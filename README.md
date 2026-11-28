@@ -20,13 +20,13 @@ Python (Pandas), Jupyter Notebook, Power BI (DAX, slicers)
 
 ## Dashboard
 ### Overview
-![Overview](images/overview.png)
+![Overview](Images/overview.png)
 ### Drivers
-![Drivers](images/drivers.png)
+![Drivers](Images/Drivers.png)
 ### Satisfaction
-![Satisfaction](images/satisfaction.png)
+![Satisfaction](Images/satifactions.png)
 ### Insights
-![Insights](images/insights.png)
+![Insights](Images/insights.png)
 
 ## Key Findings
 | Factor | Finding |
